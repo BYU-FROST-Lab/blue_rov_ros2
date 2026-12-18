@@ -31,7 +31,7 @@
   <joint name="base_to_dvl" type="fixed">
     <parent link="bluerov2/base_link"/>
     <child link="bluerov2/dvl_link"/>
-    <origin xyz="-0.27161 -0.10886 -0.01984" rpy="${pi} 0 0"/>
+    <origin xyz="-0.27161 0.10886 -0.01984" rpy="${pi} 0 0"/>
   </joint>
   <link name="bluerov2/dvl_link">
     <visual>
